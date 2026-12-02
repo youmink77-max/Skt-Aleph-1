@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beom Yun Joon · Louis — Pixel Dev Profile</title>
+  <meta
+    name="description"
+    content="채용 담당자에게 설계부터 운영·보안까지 끝까지 책임지고 구현하는 풀스택·인프라 개발자 Beom Yun Joon (Louis)의 프로젝트 경험과 문제 해결 방식을 소개합니다."
+  />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%230b1120'/%3E%3Crect x='4' y='1' width='8' height='2' fill='%2338bdf8'/%3E%3Crect x='4' y='4' width='8' height='6' fill='%23fcd34d'/%3E%3Crect x='4' y='6' width='3' height='2' fill='%230f172a'/%3E%3Crect x='9' y='6' width='3' height='2' fill='%230f172a'/%3E%3Crect x='3' y='10' width='10' height='5' fill='%231d4ed8'/%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css"
+  />
+  <link
+    rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">본문으로 건너뛰기</a>
+
+  <div class="page-shell">
+    <!-- 상단 소개 영역 (Header / Intro) -->
+    <header class="pixel-box hero-card" aria-labelledby="profile-heading">
+      <div class="hero-main">
+        <div class="avatar-frame" aria-hidden="true">
+          <!-- 16x16 픽셀 개발자 캐릭터 아바타 (crispEdges) -->
+          <svg
+            class="pixel-avatar"
+            viewBox="0 0 16 16"
+            width="64"
+            height="64"
+            shape-rendering="crispEdges"
+            focusable="false"
+          >
+            <rect width="16" height="16" fill="#0b1120" />
+            <!-- 머리카락 / 헤드셋 밴드 -->
+            <rect x="4" y="1" width="8" height="2" fill="#38bdf8" />
+            <rect x="3" y="2" width="10" height="2" fill="#1e293b" />
+            <rect x="4" y="3" width="8" height="2" fill="#0f172a" />
+            <!-- 헤드셋 이어컵 -->
+            <rect x="2" y="4" width="2" height="4" fill="#fde047" />
+            <rect x="12" y="4" width="2" height="4" fill="#fde047" />
+            <!-- 얼굴 -->
+            <rect x="4" y="4" width="8" height="6" fill="#fcd34d" />
+            <rect x="5" y="4" width="6" height="1" fill="#fde68a" />
+            <!-- 픽셀 안경 & 눈 -->
+            <rect x="4" y="6" width="3" height="2" fill="#0f172a" />
+            <rect x="9" y="6" width="3" height="2" fill="#0f172a" />
+            <rect x="7" y="6" width="2" height="1" fill="#38bdf8" />
+            <rect x="5" y="6" width="1" height="1" fill="#7dd3fc" />
+            <rect x="10" y="6" width="1" height="1" fill="#7dd3fc" />
+            <!-- 미소 -->
+            <rect x="7" y="9" width="2" height="1" fill="#b45309" />
+            <!-- 후드 / 어깨 -->
+            <rect x="3" y="10" width="10" height="5" fill="#1d4ed8" />
+            <rect x="5" y="10" width="6" height="2" fill="#38bdf8" />
+            <rect x="6" y="12" width="4" height="3" fill="#0f172a" />
+            <rect x="7" y="13" width="2" height="1" fill="#6ee7b7" />
+          </svg>
+        </div>
+
+        <div class="hero-copy">
+          <div class="hero-top-row">
+            <span class="pixel-badge badge-gold">PLAYER 01 · FULL-STACK &amp; INFRA</span>
+            <span class="pixel-badge badge-mint" aria-hidden="true">
+              <span class="blink-dot"></span>READY FOR HIRE
+            </span>
+          </div>
+          <h1 id="profile-heading" class="hero-title">
+            Beom Yun Joon <span class="title-alias">· Louis</span>
+          </h1>
+          <p class="hero-purpose">
+            이 페이지는 <strong>채용 담당자</strong>에게 설계부터 운영·보안까지 끝까지 책임지고 구현하는
+            풀스택·인프라 개발자 <strong>Beom Yun Joon (Louis)</strong>의 실제 프로젝트 경험과
+            문제 해결 방식을 보여 주기 위해 만든 페이지입니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="hero-actions" aria-label="빠른 링크 및 화면 제어">
+        <a
+          class="pixel-btn btn-primary"
+          href="https://github.com/chefbeom"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub @chefbeom
+        </a>
+        <button
+          id="motion-toggle"
+          class="pixel-btn btn-secondary"
+          type="button"
+          aria-pressed="false"
+        >
+          모션 줄이기: OFF
+        </button>
+        <a class="pixel-btn btn-ghost" href="#overview-section">
+          전체 프로젝트 비교 ↓
+        </a>
+      </div>
+    </header>
+
+    <!-- 첫 화면 핵심 2컬럼 레이아웃 -->
+    <main id="main-content" class="above-fold-grid">
+      <!-- 좌측: 장점/활동 3개 탭 + STAR + 근거 상세 보기 -->
+      <section class="pixel-box showcase-card" aria-labelledby="strengths-heading">
+        <div class="section-head">
+          <h2 id="strengths-heading" class="section-title">
+            <span class="pixel-prefix" aria-hidden="true">&gt;_</span>
+            장점 및 핵심 프로젝트 3선 (상황 · 행동 · 결과)
+          </h2>
+          <span class="key-hint">탭 선택 또는 화살표/Tab 키 이동</span>
+        </div>
+
+        <!-- 3개 장점 탭 버튼 -->
+        <div class="tab-bar" role="tablist" aria-label="핵심 장점 및 프로젝트 선택">
+          <button
+            id="tab-travel"
+            class="pixel-tab is-active"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panel-travel"
+            data-tab-target="panel-travel"
+          >
+            <svg class="tab-icon" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="2" y="2" width="12" height="12" fill="#0f172a" />
+              <rect x="2" y="2" width="12" height="3" fill="#38bdf8" />
+              <rect x="4" y="7" width="3" height="3" fill="#fde047" />
+              <rect x="9" y="7" width="3" height="2" fill="#6ee7b7" />
+              <rect x="4" y="11" width="8" height="1" fill="#cbd5e1" />
+            </svg>
+            <span class="tab-label">01. 검증 기반 풀스택</span>
+          </button>
+
+          <button
+            id="tab-gateway"
+            class="pixel-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-gateway"
+            data-tab-target="panel-gateway"
+          >
+            <svg class="tab-icon" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="2" y="2" width="12" height="12" fill="#0f172a" />
+              <rect x="3" y="4" width="10" height="2" fill="#6ee7b7" />
+              <rect x="3" y="7" width="10" height="2" fill="#38bdf8" />
+              <rect x="3" y="10" width="10" height="2" fill="#fde047" />
+              <rect x="11" y="4" width="1" height="2" fill="#0f172a" />
+              <rect x="6" y="7" width="1" height="2" fill="#0f172a" />
+            </svg>
+            <span class="tab-label">02. 게이트웨이·장애대응</span>
+          </button>
+
+          <button
+            id="tab-drive"
+            class="pixel-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panel-drive"
+            data-tab-target="panel-drive"
+          >
+            <svg class="tab-icon" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="2" y="3" width="5" height="2" fill="#fde047" />
+              <rect x="2" y="5" width="12" height="8" fill="#38bdf8" />
+              <rect x="4" y="7" width="8" height="4" fill="#0f172a" />
+              <rect x="6" y="8" width="4" height="2" fill="#6ee7b7" />
+            </svg>
+            <span class="tab-label">03. 정합성·보안 확장</span>
+          </button>
+        </div>
+
+        <!-- 탭 패널 1: TravelLedger -->
+        <article
+          id="panel-travel"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-travel"
+        >
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">끝까지 검증하는 사용자 중심 풀스택 설계 (TravelLedger / Calen)</h3>
+              <p class="panel-subtitle">일상 지출·여행 기록·파일·AI 검수를 하나로 묶은 개인 워크스페이스</p>
+            </div>
+            <div class="chip-row" aria-label="사용 기술">
+              <span class="tech-chip">Java 17</span>
+              <span class="tech-chip">Spring Boot 3.5</span>
+              <span class="tech-chip">Vue 3</span>
+              <span class="tech-chip">MariaDB · MinIO</span>
+            </div>
+          </div>
+
+          <div class="star-grid">
+            <div class="star-card star-s">
+              <span class="star-tag">S · 상황</span>
+              <p>
+                지출 내역, 여행 동선, 사진, 파일이 여러 앱에 흩어져 있었고, AI 영수증 자동 분석 결과를
+                검수 없이 바로 DB에 반영하면 오인식 데이터가 가계부를 오염시킬 위험이 있었습니다.
+              </p>
+            </div>
+            <div class="star-card star-a">
+              <span class="star-tag">A · 내가 한 행동</span>
+              <p>
+                달력 가계부·GPX/EXIF 여행 지도·드라이브를 단일 서비스로 통합하고,
+                <strong>OCR → AI 구조화 → 사용자 검수·승인 후 기록</strong> 파이프라인과 최대 3개 후보
+                AI 서버 안전 전환 구조를 구현했습니다.
+              </p>
+            </div>
+            <div class="star-card star-r">
+              <span class="star-tag">R · 관찰 가능한 결과</span>
+              <p>
+                가계부·AI 검수·여행·드라이브·운영 보안 <strong>5개 핵심 영역</strong>과 최대
+                <strong>6개 사용자 설정 집계 위젯</strong>을 구현했고, 미디어 참조 연결로 중복 저장을
+                줄인 공개 저장소와 OCI 배포 구성을 완성했습니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="evidence-bar">
+            <div class="evidence-summary">
+              <span class="evidence-label">근거 요약</span>
+              <span class="evidence-text">
+                공개 저장소에 백엔드·프론트엔드 소스, 5개 영역 기능 표, AI 검수 승인 흐름 및 OCI Compose 구성 공개
+              </span>
+            </div>
+            <div class="evidence-actions">
+              <a
+                class="pixel-btn btn-link-sm"
+                href="https://github.com/chefbeom/TravelLedger"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                저장소 보기 ↗
+              </a>
+              <button
+                class="pixel-btn btn-evidence"
+                type="button"
+                aria-expanded="false"
+                aria-controls="evidence-detail-travel"
+                data-evidence-toggle="evidence-detail-travel"
+              >
+                근거 상세 보기
+              </button>
+            </div>
+          </div>
+
+          <div id="evidence-detail-travel" class="evidence-detail" hidden>
+            <p class="evidence-detail-title">확인 가능한 구현 근거 (chefbeom/TravelLedger)</p>
+            <ul class="evidence-list">
+              <li>
+                <strong>오염 방지 검수 흐름:</strong> 이미지 업로드 → OCR 텍스트 추출 → 구조화 AI 분석 →
+                사용자 수정·승인 단계를 거쳐야만 실제 가계부에 기록되며, 분석 이력과 원본 참조를 보존해 재검수 가능
+              </li>
+              <li>
+                <strong>운영 안전 장치:</strong> 후보 AI 서버를 최대 3개 등록하되 기능별 연결 저장 전까지는 실제
+                AI 서버가 바뀌지 않도록 분리하고, API 키 암호화 저장 및 허용 호스트 제한 적용
+              </li>
+              <li>
+                <strong>공개 저장소 구성:</strong> <code>backend/</code>, <code>frontend/</code>,
+                <code>PaddleOCR/</code>, <code>docker-compose.oci.*.yml</code>, <code>codingconvention.md</code>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 탭 패널 2: model-gateway-platform -->
+        <article
+          id="panel-gateway"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-gateway"
+          hidden
+        >
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">물리 인프라와 API 계약을 분리하는 운영·장애 대응력 (AIConnect)</h3>
+              <p class="panel-subtitle">여러 GPU 노드와 외부 AI를 단일 OpenAI 호환 API로 통합한 LLM Control Plane</p>
+            </div>
+            <div class="chip-row" aria-label="사용 기술">
+              <span class="tech-chip">Spring Boot 3.5</span>
+              <span class="tech-chip">Vue 3.5 · TS</span>
+              <span class="tech-chip">Tailscale</span>
+              <span class="tech-chip">Prometheus</span>
+            </div>
+          </div>
+
+          <div class="star-grid">
+            <div class="star-card star-s">
+              <span class="star-tag">S · 상황</span>
+              <p>
+                여러 서버의 로컬 LLM(LM Studio)과 외부 AI API를 앱마다 직접 호출하면 내부 GPU 주소·모델명이
+                노출되고, 노드 장애가 날 때마다 클라이언트 설정을 수동으로 바꿔야 했습니다.
+              </p>
+            </div>
+            <div class="star-card star-a">
+              <span class="star-tag">A · 내가 한 행동</span>
+              <p>
+                OpenAI 호환 API Gateway를 구축해 논리 모델명(<code>text-pro</code> 등)과 단일 Base URL만
+                노출하고, 우선순위 기반 자동 장애 전환(Failover), 프로젝트·키별 Quota 집계, Prometheus·Grafana
+                모니터링을 설계했습니다.
+              </p>
+            </div>
+            <div class="star-card star-r">
+              <span class="star-tag">R · 관찰 가능한 결과</span>
+              <p>
+                주소 노출·수동 장애 대응·사용량 추적 불가 등 <strong>6가지 운영 문제</strong>를 단일 제어면으로
+                해결했고, Java·Vue·TypeScript 코드와 TLS·외부 모니터링 Docker Compose 구성을 공개했습니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="evidence-bar">
+            <div class="evidence-summary">
+              <span class="evidence-label">근거 요약</span>
+              <span class="evidence-text">
+                공개 저장소에 6대 운영 문제 해결 매트릭스, 논리 모델 Failover 라우터, 모니터링·TLS Compose 공개
+              </span>
+            </div>
+            <div class="evidence-actions">
+              <a
+                class="pixel-btn btn-link-sm"
+                href="https://github.com/chefbeom/model-gateway-platform"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                저장소 보기 ↗
+              </a>
+              <button
+                class="pixel-btn btn-evidence"
+                type="button"
+                aria-expanded="false"
+                aria-controls="evidence-detail-gateway"
+                data-evidence-toggle="evidence-detail-gateway"
+              >
+                근거 상세 보기
+              </button>
+            </div>
+          </div>
+
+          <div id="evidence-detail-gateway" class="evidence-detail" hidden>
+            <p class="evidence-detail-title">확인 가능한 구현 근거 (chefbeom/model-gateway-platform)</p>
+            <ul class="evidence-list">
+              <li>
+                <strong>논리 모델 추상화 &amp; 장애 전환:</strong> Project API Key → Logical Service → Priority 1/2
+                LM Studio 노드 → 승인된 외부 AI Provider 순으로 자동 전환되어 클라이언트 코드 수정 불필요
+              </li>
+              <li>
+                <strong>관측·거버넌스:</strong> 프로젝트·API 키·서비스·배포 단위로 요청량·토큰·비용·장애 이력을
+                집계하고 Tailscale 사설망으로 GPU 노드를 격리 연결
+              </li>
+              <li>
+                <strong>공개 저장소 구성:</strong> <code>src/</code>, <code>frontend/</code>, <code>infra/</code>,
+                <code>docker-compose.tailscale.yml</code>, <code>docker-compose.external-monitoring.yml</code>
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 탭 패널 3: Fileinnoutdrive -->
+        <article
+          id="panel-drive"
+          class="tab-panel"
+          role="tabpanel"
+          aria-labelledby="tab-drive"
+          hidden
+        >
+          <div class="panel-header">
+            <div>
+              <h3 class="panel-title">데이터 정합성과 보안 경계를 지키는 플랫폼 확장력 (FileInNOut Drive)</h3>
+              <p class="panel-subtitle">웹 파일 드라이브·실시간 문서 협업·Windows 동기화 클라이언트를 연결한 협업 플랫폼</p>
+            </div>
+            <div class="chip-row" aria-label="사용 기술">
+              <span class="tech-chip">Spring Boot</span>
+              <span class="tech-chip">WebSocket · Yjs</span>
+              <span class="tech-chip">C# Desktop</span>
+              <span class="tech-chip">Kubernetes</span>
+            </div>
+          </div>
+
+          <div class="star-grid">
+            <div class="star-card star-s">
+              <span class="star-tag">S · 상황</span>
+              <p>
+                팀 파일 협업 플랫폼에서 동시 업로드 시 할당량 초과, Object Storage와 DB 간 고아 객체
+                불일치, 브라우저 전용 구조로 인한 로컬 폴더 작업 단절이 주요 기술 과제였습니다.
+              </p>
+            </div>
+            <div class="star-card star-a">
+              <span class="star-tag">A · 내가 한 행동</span>
+              <p>
+                파일 공유·잠금·관리자 기능을 팀원과 구현하고, Storage I/O와 DB 트랜잭션 경계 분리·업로드 예약량
+                검증·orphan cleanup job·Refresh Token SHA-256 해시 저장을 적용했으며 C# Windows 트레이
+                동기화 클라이언트를 확장했습니다.
+              </p>
+            </div>
+            <div class="star-card star-r">
+              <span class="star-tag">R · 관찰 가능한 결과</span>
+              <p>
+                파일 관리·권한 공유·Yjs 공동 편집·관리자 감사·Windows 동기화 <strong>5개 영역</strong>을
+                단일 계정 흐름으로 통합하고, Docker Compose 원클릭 실행과 Helm/Kubernetes 배포 구성을 완성했습니다.
+              </p>
+            </div>
+          </div>
+
+          <div class="evidence-bar">
+            <div class="evidence-summary">
+              <span class="evidence-label">근거 요약</span>
+              <span class="evidence-text">
+                공개 저장소에 Storage-DB 정합성 3대 조치, 인증·STOMP 보안 규칙, C# 클라이언트 및 Helm 차트 공개
+              </span>
+            </div>
+            <div class="evidence-actions">
+              <a
+                class="pixel-btn btn-link-sm"
+                href="https://github.com/chefbeom/Fileinnoutdrive"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                저장소 보기 ↗
+              </a>
+              <button
+                class="pixel-btn btn-evidence"
+                type="button"
+                aria-expanded="false"
+                aria-controls="evidence-detail-drive"
+                data-evidence-toggle="evidence-detail-drive"
+              >
+                근거 상세 보기
+              </button>
+            </div>
+          </div>
+
+          <div id="evidence-detail-drive" class="evidence-detail" hidden>
+            <p class="evidence-detail-title">확인 가능한 구현 근거 (chefbeom/Fileinnoutdrive)</p>
+            <ul class="evidence-list">
+              <li>
+                <strong>저장소·DB 정합성:</strong> Object Storage I/O와 DB 트랜잭션 분리, 동시 업로드 예약량
+                반영으로 할당량 초과 방지, 고아 객체 추적 orphan cleanup job 구성
+              </li>
+              <li>
+                <strong>인증·실시간 연결 보안:</strong> Refresh Token 원문 대신 SHA-256 해시 저장, STOMP 연결 시
+                Access Token 및 사용자 활성 상태 검증 적용
+              </li>
+              <li>
+                <strong>공개 저장소 구성:</strong> <code>backend/</code>, <code>frontend/</code>,
+                <code>desktop-client/</code>(C# Windows tray), <code>devops/</code>(Helm/K8s)
+              </li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- 우측 사이드바: 관심 분야·기술 스택 + 공개/비공개 정보 범위 -->
+      <aside class="side-column" aria-label="프로필 요약 및 정보 공개 범위">
+        <section class="pixel-box side-card" aria-labelledby="stack-heading">
+          <h2 id="stack-heading" class="section-title">
+            <span class="pixel-prefix" aria-hidden="true">[+]</span>
+            관심 분야 &amp; 기술 스택
+          </h2>
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>관심 분야</dt>
+              <dd>풀스택 웹 서비스 · LLM API 게이트웨이 · 스토리지·인프라 운영</dd>
+            </div>
+            <div class="info-row">
+              <dt>Backend</dt>
+              <dd>Java 17 · Spring Boot 3.5 · WebSocket/STOMP · Python</dd>
+            </div>
+            <div class="info-row">
+              <dt>Frontend</dt>
+              <dd>Vue 3 · TypeScript · JavaScript · HTML5 · CSS3 · Yjs</dd>
+            </div>
+            <div class="info-row">
+              <dt>Data / Infra</dt>
+              <dd>MariaDB · Redis · MinIO/S3 · Docker · K8s/Helm · Prometheus</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="pixel-box side-card scope-card" aria-labelledby="scope-heading">
+          <h2 id="scope-heading" class="section-title">
+            <span class="pixel-prefix" aria-hidden="true">[!]</span>
+            공개 · 비공개 정보 범위
+          </h2>
+          <div class="scope-columns">
+            <div class="scope-group scope-public">
+              <h3 class="scope-subheading">공개 정보 (4개)</h3>
+              <ul>
+                <li>Beom Yun Joon · 닉네임 Louis</li>
+                <li>관심 분야 및 기술 스택</li>
+                <li>공개 프로젝트 3종·근거</li>
+                <li>공개 GitHub 프로필</li>
+              </ul>
+            </div>
+            <div class="scope-group scope-private">
+              <h3 class="scope-subheading">비공개 정보 (4개 · 0건 유지)</h3>
+              <ul>
+                <li>한글 실명·생년월일</li>
+                <li>개인 전화번호</li>
+                <li>거주지 집 주소</li>
+                <li>개인 이메일·학교·사진</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+      </aside>
+    </main>
+
+    <!-- 하단 보조 영역 (스크롤 아래: 3개 프로젝트 한눈에 비교 + 보안 원칙) -->
+    <section id="overview-section" class="pixel-box overview-section" aria-labelledby="overview-heading">
+      <div class="section-head">
+        <h2 id="overview-heading" class="section-title">
+          <span class="pixel-prefix" aria-hidden="true">[*]</span>
+          진행 프로젝트 3건 아키텍처 한눈에 보기
+        </h2>
+        <a class="pixel-btn btn-ghost-sm" href="#top">맨 위로 ↑</a>
+      </div>
+
+      <div class="overview-grid">
+        <article class="overview-item">
+          <h3 class="overview-title">1. TravelLedger (Calen)</h3>
+          <p class="overview-desc">
+            달력 가계부, AI 영수증 검수, GPX/EXIF 여행 지도, 파일 드라이브를 연결한 개인 워크스페이스.
+          </p>
+          <p class="overview-meta">핵심 키워드: 사용자 승인 기반 AI 반영 · 3후보 AI 서버 안전 전환 · OCI 배포</p>
+          <a
+            class="overview-link"
+            href="https://github.com/chefbeom/TravelLedger"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            github.com/chefbeom/TravelLedger ↗
+          </a>
+        </article>
+
+        <article class="overview-item">
+          <h3 class="overview-title">2. model-gateway-platform (AIConnect)</h3>
+          <p class="overview-desc">
+            로컬 LM Studio GPU 노드와 외부 AI Provider를 논리 모델명으로 통합 라우팅하는 LLM Control Plane.
+          </p>
+          <p class="overview-meta">핵심 키워드: 우선순위 Failover · 멀티테넌트 Quota · Prometheus/Grafana</p>
+          <a
+            class="overview-link"
+            href="https://github.com/chefbeom/model-gateway-platform"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            github.com/chefbeom/model-gateway-platform ↗
+          </a>
+        </article>
+
+        <article class="overview-item">
+          <h3 class="overview-title">3. Fileinnoutdrive</h3>
+          <p class="overview-desc">
+            웹 드라이브, 권한 공유, Yjs 실시간 문서 협업, 관리자 감사, C# Windows 동기화를 묶은 플랫폼.
+          </p>
+          <p class="overview-meta">핵심 키워드: Storage-DB 경계 분리 · SHA-256 토큰 · Helm/Kubernetes</p>
+          <a
+            class="overview-link"
+            href="https://github.com/chefbeom/Fileinnoutdrive"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            github.com/chefbeom/Fileinnoutdrive ↗
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <footer class="pixel-footer">
+      <p>
+        본 페이지는 로그인 없이 열람 가능한 정적 HTML/CSS/JS 공개 페이지이며, 비공개 개인정보와 비밀값을
+        페이지·소스·저장소 기록 어디에도 포함하지 않습니다.
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

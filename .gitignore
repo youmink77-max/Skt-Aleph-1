@@ -1,0 +1,12 @@
+# OS & Editor temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+node_modules/
+__pycache__/
+*.pyc
