@@ -366,8 +366,8 @@ body {
   animation: penguin-waddle 0.55s steps(4, end);
 }
 
-.animal-btn.is-acting[data-animal="baby-penguin"] svg {
-  animation: baby-penguin-bounce 0.55s steps(4, end);
+.animal-btn.is-acting[data-animal="sheep"] svg {
+  animation: sheep-hop 0.55s steps(4, end);
 }
 
 @keyframes otter-crack {
@@ -405,9 +405,9 @@ body {
   100% { transform: rotate(0deg); }
 }
 
-@keyframes baby-penguin-bounce {
+@keyframes sheep-hop {
   0% { transform: translateY(0) scale(1); }
-  35% { transform: translateY(-6px) scale(1.08); }
+  35% { transform: translateY(-6px) scale(1.06); }
   70% { transform: translateY(0) scale(0.96); }
   100% { transform: translateY(0) scale(1); }
 }
