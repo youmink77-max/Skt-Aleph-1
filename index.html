@@ -11,14 +11,14 @@
   <link
     rel="icon"
     type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%230b1120'/%3E%3Crect x='4' y='1' width='8' height='2' fill='%2338bdf8'/%3E%3Crect x='4' y='4' width='8' height='6' fill='%23fcd34d'/%3E%3Crect x='4' y='6' width='3' height='2' fill='%230f172a'/%3E%3Crect x='9' y='6' width='3' height='2' fill='%230f172a'/%3E%3Crect x='3' y='10' width='10' height='5' fill='%231d4ed8'/%3E%3C/svg%3E"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' shape-rendering='crispEdges'%3E%3Crect width='16' height='16' fill='%231d4ed8'/%3E%3Crect x='4' y='2' width='8' height='2' fill='%230f172a'/%3E%3Crect x='4' y='4' width='8' height='6' fill='%23fde68a'/%3E%3Crect x='4' y='6' width='3' height='2' fill='%230f172a'/%3E%3Crect x='9' y='6' width='3' height='2' fill='%230f172a'/%3E%3Crect x='3' y='10' width='10' height='5' fill='%23facc15'/%3E%3C/svg%3E"
   />
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     rel="stylesheet"
-    href="https://cdn.jsdelivr.net/npm/galmuri/dist/galmuri.css"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css"
   />
   <link
     rel="stylesheet"
@@ -31,50 +31,59 @@
 
   <div class="page-shell">
     <!-- 상단 소개 영역 (Header / Intro) -->
-    <header class="pixel-box hero-card" aria-labelledby="profile-heading">
+    <header class="pixel-surface hero-card" aria-labelledby="profile-heading">
       <div class="hero-main">
+        <!-- 픽셀 풍경 + 개발자 캐릭터 아바타 (24x24 crispEdges) -->
         <div class="avatar-frame" aria-hidden="true">
-          <!-- 16x16 픽셀 개발자 캐릭터 아바타 (crispEdges) -->
           <svg
             class="pixel-avatar"
-            viewBox="0 0 16 16"
-            width="64"
-            height="64"
+            viewBox="0 0 24 24"
+            width="72"
+            height="72"
             shape-rendering="crispEdges"
             focusable="false"
           >
-            <rect width="16" height="16" fill="#0b1120" />
-            <!-- 머리카락 / 헤드셋 밴드 -->
-            <rect x="4" y="1" width="8" height="2" fill="#38bdf8" />
-            <rect x="3" y="2" width="10" height="2" fill="#1e293b" />
-            <rect x="4" y="3" width="8" height="2" fill="#0f172a" />
-            <!-- 헤드셋 이어컵 -->
-            <rect x="2" y="4" width="2" height="4" fill="#fde047" />
-            <rect x="12" y="4" width="2" height="4" fill="#fde047" />
-            <!-- 얼굴 -->
-            <rect x="4" y="4" width="8" height="6" fill="#fcd34d" />
-            <rect x="5" y="4" width="6" height="1" fill="#fde68a" />
-            <!-- 픽셀 안경 & 눈 -->
-            <rect x="4" y="6" width="3" height="2" fill="#0f172a" />
-            <rect x="9" y="6" width="3" height="2" fill="#0f172a" />
-            <rect x="7" y="6" width="2" height="1" fill="#38bdf8" />
-            <rect x="5" y="6" width="1" height="1" fill="#7dd3fc" />
-            <rect x="10" y="6" width="1" height="1" fill="#7dd3fc" />
-            <!-- 미소 -->
-            <rect x="7" y="9" width="2" height="1" fill="#b45309" />
-            <!-- 후드 / 어깨 -->
-            <rect x="3" y="10" width="10" height="5" fill="#1d4ed8" />
-            <rect x="5" y="10" width="6" height="2" fill="#38bdf8" />
-            <rect x="6" y="12" width="4" height="3" fill="#0f172a" />
-            <rect x="7" y="13" width="2" height="1" fill="#6ee7b7" />
+            <!-- 하늘 & 픽셀 구름 & 초록 언덕 (레퍼런스 풍경 감성) -->
+            <rect width="24" height="24" fill="#38bdf8" />
+            <rect x="0" y="0" width="24" height="5" fill="#0284c7" />
+            <rect x="2" y="3" width="5" height="2" fill="#ffffff" />
+            <rect x="3" y="2" width="3" height="1" fill="#ffffff" />
+            <rect x="17" y="4" width="5" height="2" fill="#ffffff" />
+            <rect x="18" y="3" width="3" height="1" fill="#ffffff" />
+            <rect x="0" y="18" width="24" height="6" fill="#16a34a" />
+            <rect x="0" y="19" width="7" height="1" fill="#22c55e" />
+            <rect x="16" y="18" width="8" height="2" fill="#22c55e" />
+
+            <!-- 개발자 캐릭터: 머리카락 & 헤드셋 -->
+            <rect x="7" y="3" width="10" height="2" fill="#0f172a" />
+            <rect x="6" y="5" width="12" height="3" fill="#1e293b" />
+            <rect x="5" y="7" width="2" height="5" fill="#1d4ed8" />
+            <rect x="17" y="7" width="2" height="5" fill="#1d4ed8" />
+            <rect x="6" y="4" width="12" height="1" fill="#facc15" />
+
+            <!-- 얼굴 & 픽셀 안경 -->
+            <rect x="7" y="7" width="10" height="7" fill="#fde68a" />
+            <rect x="7" y="9" width="4" height="3" fill="#0f172a" />
+            <rect x="13" y="9" width="4" height="3" fill="#0f172a" />
+            <rect x="11" y="10" width="2" height="1" fill="#0f172a" />
+            <rect x="8" y="10" width="2" height="1" fill="#60a5fa" />
+            <rect x="14" y="10" width="2" height="1" fill="#60a5fa" />
+            <rect x="11" y="13" width="2" height="1" fill="#b45309" />
+
+            <!-- 후드티 & 노트북 모티프 -->
+            <rect x="5" y="14" width="14" height="8" fill="#1d4ed8" />
+            <rect x="8" y="14" width="8" height="2" fill="#3b82f6" />
+            <rect x="7" y="17" width="10" height="6" fill="#0f172a" />
+            <rect x="8" y="18" width="8" height="4" fill="#e2e8f0" />
+            <rect x="11" y="19" width="2" height="2" fill="#1d4ed8" />
           </svg>
         </div>
 
         <div class="hero-copy">
           <div class="hero-top-row">
-            <span class="pixel-badge badge-gold">PLAYER 01 · FULL-STACK &amp; INFRA</span>
-            <span class="pixel-badge badge-mint" aria-hidden="true">
-              <span class="blink-dot"></span>READY FOR HIRE
+            <span class="pixel-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              LOUIS.DEV · FULL-STACK &amp; INFRA
             </span>
           </div>
           <h1 id="profile-heading" class="hero-title">
@@ -89,38 +98,65 @@
       </div>
 
       <div class="hero-actions" aria-label="빠른 링크 및 화면 제어">
-        <a
-          class="pixel-btn btn-primary"
-          href="https://github.com/chefbeom"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          GitHub @chefbeom
-        </a>
-        <button
-          id="motion-toggle"
-          class="pixel-btn btn-secondary"
-          type="button"
-          aria-pressed="false"
-        >
-          모션 줄이기: OFF
-        </button>
-        <a class="pixel-btn btn-ghost" href="#overview-section">
-          전체 프로젝트 비교 ↓
-        </a>
+        <div class="cta-mascot-wrap">
+          <!-- 픽셀 공룡 컴패니언 마스코트 (레퍼런스 1 모티프) -->
+          <svg
+            class="pixel-mascot"
+            viewBox="0 0 16 16"
+            width="28"
+            height="28"
+            shape-rendering="crispEdges"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <rect x="4" y="2" width="7" height="1" fill="#0f172a" />
+            <rect x="3" y="3" width="1" height="5" fill="#0f172a" />
+            <rect x="11" y="3" width="1" height="5" fill="#0f172a" />
+            <rect x="4" y="3" width="7" height="5" fill="#3b82f6" />
+            <rect x="9" y="4" width="1" height="2" fill="#ffffff" />
+            <rect x="10" y="4" width="1" height="2" fill="#0f172a" />
+            <rect x="12" y="5" width="2" height="2" fill="#60a5fa" />
+            <rect x="4" y="8" width="6" height="5" fill="#1d4ed8" />
+            <rect x="2" y="9" width="2" height="3" fill="#60a5fa" />
+            <rect x="10" y="9" width="2" height="2" fill="#facc15" />
+            <rect x="4" y="13" width="2" height="2" fill="#0f172a" />
+            <rect x="8" y="13" width="2" height="2" fill="#0f172a" />
+          </svg>
+          <a
+            class="pixel-btn btn-primary"
+            href="https://github.com/chefbeom"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub @chefbeom ↗
+          </a>
+        </div>
+
+        <div class="secondary-actions">
+          <a class="pixel-btn btn-outline" href="#overview-section">
+            전체 프로젝트 비교 ↓
+          </a>
+          <button
+            id="motion-toggle"
+            class="utility-toggle"
+            type="button"
+            aria-pressed="false"
+          >
+            모션 줄이기: OFF
+          </button>
+        </div>
       </div>
     </header>
 
     <!-- 첫 화면 핵심 2컬럼 레이아웃 -->
     <main id="main-content" class="above-fold-grid">
       <!-- 좌측: 장점/활동 3개 탭 + STAR + 근거 상세 보기 -->
-      <section class="pixel-box showcase-card" aria-labelledby="strengths-heading">
+      <section class="pixel-surface showcase-card" aria-labelledby="strengths-heading">
         <div class="section-head">
           <h2 id="strengths-heading" class="section-title">
-            <span class="pixel-prefix" aria-hidden="true">&gt;_</span>
+            <span class="section-marker" aria-hidden="true"></span>
             장점 및 핵심 프로젝트 3선 (상황 · 행동 · 결과)
           </h2>
-          <span class="key-hint">탭 선택 또는 화살표/Tab 키 이동</span>
         </div>
 
         <!-- 3개 장점 탭 버튼 -->
@@ -134,12 +170,13 @@
             aria-controls="panel-travel"
             data-tab-target="panel-travel"
           >
-            <svg class="tab-icon" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges" aria-hidden="true">
-              <rect x="2" y="2" width="12" height="12" fill="#0f172a" />
-              <rect x="2" y="2" width="12" height="3" fill="#38bdf8" />
-              <rect x="4" y="7" width="3" height="3" fill="#fde047" />
-              <rect x="9" y="7" width="3" height="2" fill="#6ee7b7" />
-              <rect x="4" y="11" width="8" height="1" fill="#cbd5e1" />
+            <svg class="tab-icon" viewBox="0 0 16 16" width="22" height="22" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="1" y="1" width="14" height="14" fill="#eff6ff" />
+              <rect x="1" y="1" width="14" height="4" fill="#1d4ed8" />
+              <rect x="3" y="7" width="4" height="4" fill="#facc15" />
+              <rect x="9" y="7" width="4" height="2" fill="#0f172a" />
+              <rect x="9" y="10" width="4" height="1" fill="#1d4ed8" />
+              <rect x="3" y="12" width="10" height="1" fill="#64748b" />
             </svg>
             <span class="tab-label">01. 검증 기반 풀스택</span>
           </button>
@@ -153,13 +190,13 @@
             aria-controls="panel-gateway"
             data-tab-target="panel-gateway"
           >
-            <svg class="tab-icon" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges" aria-hidden="true">
-              <rect x="2" y="2" width="12" height="12" fill="#0f172a" />
-              <rect x="3" y="4" width="10" height="2" fill="#6ee7b7" />
-              <rect x="3" y="7" width="10" height="2" fill="#38bdf8" />
-              <rect x="3" y="10" width="10" height="2" fill="#fde047" />
-              <rect x="11" y="4" width="1" height="2" fill="#0f172a" />
-              <rect x="6" y="7" width="1" height="2" fill="#0f172a" />
+            <svg class="tab-icon" viewBox="0 0 16 16" width="22" height="22" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="1" y="1" width="14" height="14" fill="#0f172a" />
+              <rect x="3" y="3" width="10" height="2" fill="#60a5fa" />
+              <rect x="3" y="7" width="10" height="2" fill="#facc15" />
+              <rect x="3" y="11" width="10" height="2" fill="#22c55e" />
+              <rect x="11" y="3" width="1" height="2" fill="#0f172a" />
+              <rect x="5" y="7" width="1" height="2" fill="#0f172a" />
             </svg>
             <span class="tab-label">02. 게이트웨이·장애대응</span>
           </button>
@@ -173,11 +210,11 @@
             aria-controls="panel-drive"
             data-tab-target="panel-drive"
           >
-            <svg class="tab-icon" viewBox="0 0 16 16" width="16" height="16" shape-rendering="crispEdges" aria-hidden="true">
-              <rect x="2" y="3" width="5" height="2" fill="#fde047" />
-              <rect x="2" y="5" width="12" height="8" fill="#38bdf8" />
-              <rect x="4" y="7" width="8" height="4" fill="#0f172a" />
-              <rect x="6" y="8" width="4" height="2" fill="#6ee7b7" />
+            <svg class="tab-icon" viewBox="0 0 16 16" width="22" height="22" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="1" y="2" width="6" height="2" fill="#facc15" />
+              <rect x="1" y="4" width="14" height="10" fill="#1d4ed8" />
+              <rect x="3" y="6" width="10" height="6" fill="#ffffff" />
+              <rect x="5" y="8" width="6" height="2" fill="#0f172a" />
             </svg>
             <span class="tab-label">03. 정합성·보안 확장</span>
           </button>
@@ -191,15 +228,15 @@
           aria-labelledby="tab-travel"
         >
           <div class="panel-header">
-            <div>
+            <div class="panel-title-wrap">
               <h3 class="panel-title">끝까지 검증하는 사용자 중심 풀스택 설계 (TravelLedger / Calen)</h3>
               <p class="panel-subtitle">일상 지출·여행 기록·파일·AI 검수를 하나로 묶은 개인 워크스페이스</p>
             </div>
             <div class="chip-row" aria-label="사용 기술">
-              <span class="tech-chip">Java 17</span>
-              <span class="tech-chip">Spring Boot 3.5</span>
-              <span class="tech-chip">Vue 3</span>
-              <span class="tech-chip">MariaDB · MinIO</span>
+              <span class="stack-chip">Java 17</span>
+              <span class="stack-chip">Spring Boot 3.5</span>
+              <span class="stack-chip">Vue 3</span>
+              <span class="stack-chip">MariaDB · MinIO</span>
             </div>
           </div>
 
@@ -238,7 +275,7 @@
             </div>
             <div class="evidence-actions">
               <a
-                class="pixel-btn btn-link-sm"
+                class="pixel-btn btn-outline-sm"
                 href="https://github.com/chefbeom/TravelLedger"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -285,15 +322,15 @@
           hidden
         >
           <div class="panel-header">
-            <div>
+            <div class="panel-title-wrap">
               <h3 class="panel-title">물리 인프라와 API 계약을 분리하는 운영·장애 대응력 (AIConnect)</h3>
               <p class="panel-subtitle">여러 GPU 노드와 외부 AI를 단일 OpenAI 호환 API로 통합한 LLM Control Plane</p>
             </div>
             <div class="chip-row" aria-label="사용 기술">
-              <span class="tech-chip">Spring Boot 3.5</span>
-              <span class="tech-chip">Vue 3.5 · TS</span>
-              <span class="tech-chip">Tailscale</span>
-              <span class="tech-chip">Prometheus</span>
+              <span class="stack-chip">Spring Boot 3.5</span>
+              <span class="stack-chip">Vue 3.5 · TS</span>
+              <span class="stack-chip">Tailscale</span>
+              <span class="stack-chip">Prometheus</span>
             </div>
           </div>
 
@@ -331,7 +368,7 @@
             </div>
             <div class="evidence-actions">
               <a
-                class="pixel-btn btn-link-sm"
+                class="pixel-btn btn-outline-sm"
                 href="https://github.com/chefbeom/model-gateway-platform"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -378,15 +415,15 @@
           hidden
         >
           <div class="panel-header">
-            <div>
+            <div class="panel-title-wrap">
               <h3 class="panel-title">데이터 정합성과 보안 경계를 지키는 플랫폼 확장력 (FileInNOut Drive)</h3>
               <p class="panel-subtitle">웹 파일 드라이브·실시간 문서 협업·Windows 동기화 클라이언트를 연결한 협업 플랫폼</p>
             </div>
             <div class="chip-row" aria-label="사용 기술">
-              <span class="tech-chip">Spring Boot</span>
-              <span class="tech-chip">WebSocket · Yjs</span>
-              <span class="tech-chip">C# Desktop</span>
-              <span class="tech-chip">Kubernetes</span>
+              <span class="stack-chip">Spring Boot</span>
+              <span class="stack-chip">WebSocket · Yjs</span>
+              <span class="stack-chip">C# Desktop</span>
+              <span class="stack-chip">Kubernetes</span>
             </div>
           </div>
 
@@ -424,7 +461,7 @@
             </div>
             <div class="evidence-actions">
               <a
-                class="pixel-btn btn-link-sm"
+                class="pixel-btn btn-outline-sm"
                 href="https://github.com/chefbeom/Fileinnoutdrive"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -463,43 +500,65 @@
         </article>
       </section>
 
-      <!-- 우측 사이드바: 관심 분야·기술 스택 + 공개/비공개 정보 범위 -->
+      <!-- 우측 사이드바: 관심 분야·기술 스택(칩 통일) + 공개/비공개 정보 범위 -->
       <aside class="side-column" aria-label="프로필 요약 및 정보 공개 범위">
-        <section class="pixel-box side-card" aria-labelledby="stack-heading">
+        <section class="pixel-surface side-card" aria-labelledby="stack-heading">
           <h2 id="stack-heading" class="section-title">
-            <span class="pixel-prefix" aria-hidden="true">[+]</span>
+            <span class="section-marker" aria-hidden="true"></span>
             관심 분야 &amp; 기술 스택
           </h2>
           <dl class="info-list">
             <div class="info-row">
               <dt>관심 분야</dt>
-              <dd>풀스택 웹 서비스 · LLM API 게이트웨이 · 스토리지·인프라 운영</dd>
+              <dd class="chip-wrap">
+                <span class="stack-chip">풀스택 웹 서비스</span>
+                <span class="stack-chip">LLM API 게이트웨이</span>
+                <span class="stack-chip">스토리지·인프라 운영</span>
+              </dd>
             </div>
             <div class="info-row">
               <dt>Backend</dt>
-              <dd>Java 17 · Spring Boot 3.5 · WebSocket/STOMP · Python</dd>
+              <dd class="chip-wrap">
+                <span class="stack-chip">Java 17</span>
+                <span class="stack-chip">Spring Boot 3.5</span>
+                <span class="stack-chip">WebSocket/STOMP</span>
+                <span class="stack-chip">Python</span>
+              </dd>
             </div>
             <div class="info-row">
               <dt>Frontend</dt>
-              <dd>Vue 3 · TypeScript · JavaScript · HTML5 · CSS3 · Yjs</dd>
+              <dd class="chip-wrap">
+                <span class="stack-chip">Vue 3</span>
+                <span class="stack-chip">TypeScript</span>
+                <span class="stack-chip">JavaScript</span>
+                <span class="stack-chip">HTML5 · CSS3</span>
+                <span class="stack-chip">Yjs</span>
+              </dd>
             </div>
             <div class="info-row">
               <dt>Data / Infra</dt>
-              <dd>MariaDB · Redis · MinIO/S3 · Docker · K8s/Helm · Prometheus</dd>
+              <dd class="chip-wrap">
+                <span class="stack-chip">MariaDB</span>
+                <span class="stack-chip">Redis</span>
+                <span class="stack-chip">MinIO/S3</span>
+                <span class="stack-chip">Docker</span>
+                <span class="stack-chip">K8s/Helm</span>
+                <span class="stack-chip">Prometheus</span>
+              </dd>
             </div>
           </dl>
         </section>
 
-        <section class="pixel-box side-card scope-card" aria-labelledby="scope-heading">
+        <section class="pixel-surface side-card scope-card" aria-labelledby="scope-heading">
           <h2 id="scope-heading" class="section-title">
-            <span class="pixel-prefix" aria-hidden="true">[!]</span>
+            <span class="section-marker" aria-hidden="true"></span>
             공개 · 비공개 정보 범위
           </h2>
           <div class="scope-columns">
             <div class="scope-group scope-public">
               <h3 class="scope-subheading">공개 정보 (4개)</h3>
               <ul>
-                <li>Beom Yun Joon · 닉네임 Louis</li>
+                <li>Beom Yun Joon · Louis</li>
                 <li>관심 분야 및 기술 스택</li>
                 <li>공개 프로젝트 3종·근거</li>
                 <li>공개 GitHub 프로필</li>
@@ -520,13 +579,13 @@
     </main>
 
     <!-- 하단 보조 영역 (스크롤 아래: 3개 프로젝트 한눈에 비교 + 보안 원칙) -->
-    <section id="overview-section" class="pixel-box overview-section" aria-labelledby="overview-heading">
+    <section id="overview-section" class="pixel-surface overview-section" aria-labelledby="overview-heading">
       <div class="section-head">
         <h2 id="overview-heading" class="section-title">
-          <span class="pixel-prefix" aria-hidden="true">[*]</span>
+          <span class="section-marker" aria-hidden="true"></span>
           진행 프로젝트 3건 아키텍처 한눈에 보기
         </h2>
-        <a class="pixel-btn btn-ghost-sm" href="#top">맨 위로 ↑</a>
+        <a class="pixel-btn btn-outline-sm" href="#top">맨 위로 ↑</a>
       </div>
 
       <div class="overview-grid">
