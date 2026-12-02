@@ -3,6 +3,8 @@
   const panels = Array.from(document.querySelectorAll('[role="tabpanel"]'));
   const evidenceButtons = Array.from(document.querySelectorAll('[data-evidence-toggle]'));
   const motionToggle = document.getElementById('motion-toggle');
+  const animalButtons = Array.from(document.querySelectorAll('.animal-btn'));
+  const animalLive = document.getElementById('animal-live');
 
   function activateTab(nextTab, moveFocus = false) {
     if (!nextTab) return;
@@ -81,4 +83,51 @@
       applyMotionState();
     });
   }
+
+  animalButtons.forEach((button) => {
+    const bubble = button.querySelector('.animal-bubble');
+    const hoverLine = button.getAttribute('data-hover-line') || '';
+    const actionLine = button.getAttribute('data-action-line') || hoverLine;
+    let actTimer = null;
+    let talkTimer = null;
+
+    button.addEventListener('mouseenter', () => {
+      if (bubble && !button.classList.contains('is-talking')) {
+        bubble.textContent = hoverLine;
+      }
+    });
+
+    button.addEventListener('focus', () => {
+      if (bubble && !button.classList.contains('is-talking')) {
+        bubble.textContent = hoverLine;
+      }
+    });
+
+    button.addEventListener('click', () => {
+      if (actTimer) clearTimeout(actTimer);
+      if (talkTimer) clearTimeout(talkTimer);
+
+      button.classList.remove('is-acting');
+      void button.offsetWidth;
+      button.classList.add('is-acting', 'is-talking');
+
+      if (bubble) {
+        bubble.textContent = actionLine;
+      }
+      if (animalLive) {
+        animalLive.textContent = actionLine;
+      }
+
+      actTimer = window.setTimeout(() => {
+        button.classList.remove('is-acting');
+      }, 600);
+
+      talkTimer = window.setTimeout(() => {
+        button.classList.remove('is-talking');
+        if (bubble) {
+          bubble.textContent = hoverLine;
+        }
+      }, 2000);
+    });
+  });
 })();

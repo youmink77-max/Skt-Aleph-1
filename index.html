@@ -100,49 +100,59 @@
       <div class="hero-actions" aria-label="빠른 링크 및 화면 제어">
         <div class="cta-mascot-wrap">
           <!-- 조개를 들고 있는 픽셀 수달 (38x38) -->
-          <svg
-            class="pixel-mascot pixel-sprite"
-            viewBox="0 0 20 20"
-            width="38"
-            height="38"
-            shape-rendering="crispEdges"
-            aria-hidden="true"
-            focusable="false"
+          <button
+            class="animal-btn animal-hero"
+            type="button"
+            data-animal="otter"
+            data-hover-line="아삭! 조개 깨고 GitHub 구경할래?"
+            data-action-line="딱딱! 오늘도 버그 0건!"
+            aria-label="조개 들고 있는 수달 캐릭터 (클릭 시 액션)"
           >
-            <!-- 둥근 귀 -->
-            <rect x="4" y="2" width="2" height="2" fill="#451a03" />
-            <rect x="14" y="2" width="2" height="2" fill="#451a03" />
-            <!-- 머리 외곽선 & 갈색 털 -->
-            <rect x="6" y="2" width="8" height="1" fill="#451a03" />
-            <rect x="4" y="4" width="1" height="5" fill="#451a03" />
-            <rect x="15" y="4" width="1" height="5" fill="#451a03" />
-            <rect x="5" y="3" width="10" height="7" fill="#92400e" />
-            <!-- 크림색 얼굴 -->
-            <rect x="6" y="5" width="8" height="5" fill="#fef3c7" />
-            <rect x="7" y="4" width="6" height="1" fill="#fde68a" />
-            <!-- 눈 · 코 · 수염 -->
-            <rect x="7" y="5" width="1" height="2" fill="#0f172a" />
-            <rect x="12" y="5" width="1" height="2" fill="#0f172a" />
-            <rect x="9" y="7" width="2" height="1" fill="#0f172a" />
-            <rect x="5" y="7" width="1" height="1" fill="#78350f" />
-            <rect x="14" y="7" width="1" height="1" fill="#78350f" />
-            <!-- 꼬리 & 몸통 -->
-            <rect x="2" y="13" width="3" height="3" fill="#78350f" />
-            <rect x="4" y="10" width="12" height="7" fill="#92400e" />
-            <rect x="6" y="10" width="8" height="7" fill="#fde68a" />
-            <!-- 분홍 부채꼴 조개 & 앞발 -->
-            <rect x="7" y="11" width="6" height="1" fill="#be185d" />
-            <rect x="6" y="12" width="8" height="3" fill="#fbcfe8" />
-            <rect x="7" y="12" width="1" height="2" fill="#ffffff" />
-            <rect x="10" y="12" width="1" height="2" fill="#ffffff" />
-            <rect x="12" y="12" width="1" height="2" fill="#f472b6" />
-            <rect x="8" y="15" width="4" height="1" fill="#be185d" />
-            <rect x="5" y="12" width="2" height="2" fill="#78350f" />
-            <rect x="13" y="12" width="2" height="2" fill="#78350f" />
-            <!-- 발 -->
-            <rect x="6" y="17" width="3" height="2" fill="#451a03" />
-            <rect x="11" y="17" width="3" height="2" fill="#451a03" />
-          </svg>
+            <svg
+              class="pixel-mascot pixel-sprite"
+              viewBox="0 0 20 20"
+              width="38"
+              height="38"
+              shape-rendering="crispEdges"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <!-- 둥근 귀 -->
+              <rect x="4" y="2" width="2" height="2" fill="#451a03" />
+              <rect x="14" y="2" width="2" height="2" fill="#451a03" />
+              <!-- 머리 외곽선 & 갈색 털 -->
+              <rect x="6" y="2" width="8" height="1" fill="#451a03" />
+              <rect x="4" y="4" width="1" height="5" fill="#451a03" />
+              <rect x="15" y="4" width="1" height="5" fill="#451a03" />
+              <rect x="5" y="3" width="10" height="7" fill="#92400e" />
+              <!-- 크림색 얼굴 -->
+              <rect x="6" y="5" width="8" height="5" fill="#fef3c7" />
+              <rect x="7" y="4" width="6" height="1" fill="#fde68a" />
+              <!-- 눈 · 코 · 수염 -->
+              <rect x="7" y="5" width="1" height="2" fill="#0f172a" />
+              <rect x="12" y="5" width="1" height="2" fill="#0f172a" />
+              <rect x="9" y="7" width="2" height="1" fill="#0f172a" />
+              <rect x="5" y="7" width="1" height="1" fill="#78350f" />
+              <rect x="14" y="7" width="1" height="1" fill="#78350f" />
+              <!-- 꼬리 & 몸통 -->
+              <rect x="2" y="13" width="3" height="3" fill="#78350f" />
+              <rect x="4" y="10" width="12" height="7" fill="#92400e" />
+              <rect x="6" y="10" width="8" height="7" fill="#fde68a" />
+              <!-- 분홍 부채꼴 조개 & 앞발 -->
+              <rect x="7" y="11" width="6" height="1" fill="#be185d" />
+              <rect x="6" y="12" width="8" height="3" fill="#fbcfe8" />
+              <rect x="7" y="12" width="1" height="2" fill="#ffffff" />
+              <rect x="10" y="12" width="1" height="2" fill="#ffffff" />
+              <rect x="12" y="12" width="1" height="2" fill="#f472b6" />
+              <rect x="8" y="15" width="4" height="1" fill="#be185d" />
+              <rect x="5" y="12" width="2" height="2" fill="#78350f" />
+              <rect x="13" y="12" width="2" height="2" fill="#78350f" />
+              <!-- 발 -->
+              <rect x="6" y="17" width="3" height="2" fill="#451a03" />
+              <rect x="11" y="17" width="3" height="2" fill="#451a03" />
+            </svg>
+            <span class="animal-bubble animal-bubble--down" aria-hidden="true">아삭! 조개 깨고 GitHub 구경할래?</span>
+          </button>
           <a
             class="pixel-btn btn-primary"
             href="https://github.com/chefbeom"
@@ -179,53 +189,73 @@
             장점 및 핵심 프로젝트 3선 (상황 · 행동 · 결과)
           </h2>
           <!-- 좌측 섹션 여백: 픽셀 고양이 + 픽셀 강아지 듀오 (각 34x34) -->
-          <div class="sprite-pair" aria-hidden="true">
-            <svg class="pixel-sprite header-animal" viewBox="0 0 18 18" width="34" height="34" shape-rendering="crispEdges" focusable="false">
-              <!-- 픽셀 고양이 -->
-              <rect x="3" y="1" width="2" height="3" fill="#0f172a" />
-              <rect x="13" y="1" width="2" height="3" fill="#0f172a" />
-              <rect x="4" y="2" width="2" height="2" fill="#f97316" />
-              <rect x="12" y="2" width="2" height="2" fill="#f97316" />
-              <rect x="4" y="3" width="1" height="1" fill="#fda4af" />
-              <rect x="13" y="3" width="1" height="1" fill="#fda4af" />
-              <rect x="5" y="3" width="8" height="1" fill="#0f172a" />
-              <rect x="3" y="4" width="12" height="6" fill="#fb923c" />
-              <rect x="2" y="4" width="1" height="5" fill="#0f172a" />
-              <rect x="15" y="4" width="1" height="5" fill="#0f172a" />
-              <rect x="8" y="4" width="2" height="2" fill="#ea580c" />
-              <rect x="5" y="6" width="2" height="2" fill="#0f172a" />
-              <rect x="11" y="6" width="2" height="2" fill="#0f172a" />
-              <rect x="6" y="8" width="6" height="2" fill="#ffffff" />
-              <rect x="8" y="8" width="2" height="1" fill="#f43f5e" />
-              <rect x="4" y="10" width="9" height="5" fill="#f97316" />
-              <rect x="7" y="11" width="3" height="4" fill="#ffffff" />
-              <rect x="13" y="12" width="3" height="2" fill="#ea580c" />
-              <rect x="15" y="9" width="2" height="3" fill="#f97316" />
-              <rect x="5" y="15" width="2" height="2" fill="#ffffff" />
-              <rect x="10" y="15" width="2" height="2" fill="#ffffff" />
-              <rect x="5" y="17" width="2" height="1" fill="#0f172a" />
-              <rect x="10" y="17" width="2" height="1" fill="#0f172a" />
-            </svg>
-            <svg class="pixel-sprite header-animal sprite-delay-1" viewBox="0 0 18 18" width="34" height="34" shape-rendering="crispEdges" focusable="false">
-              <!-- 픽셀 강아지 -->
-              <rect x="4" y="2" width="10" height="1" fill="#0f172a" />
-              <rect x="2" y="4" width="2" height="5" fill="#78350f" />
-              <rect x="14" y="4" width="2" height="5" fill="#78350f" />
-              <rect x="4" y="3" width="10" height="7" fill="#f59e0b" />
-              <rect x="6" y="5" width="1" height="2" fill="#0f172a" />
-              <rect x="11" y="5" width="1" height="2" fill="#0f172a" />
-              <rect x="6" y="7" width="6" height="3" fill="#fef3c7" />
-              <rect x="8" y="7" width="2" height="1" fill="#0f172a" />
-              <rect x="8" y="9" width="2" height="2" fill="#fb7185" />
-              <rect x="5" y="10" width="8" height="5" fill="#f59e0b" />
-              <rect x="7" y="11" width="4" height="4" fill="#fef3c7" />
-              <rect x="13" y="12" width="2" height="2" fill="#d97706" />
-              <rect x="14" y="10" width="2" height="2" fill="#f59e0b" />
-              <rect x="5" y="15" width="2" height="2" fill="#fef3c7" />
-              <rect x="11" y="15" width="2" height="2" fill="#fef3c7" />
-              <rect x="5" y="17" width="2" height="1" fill="#0f172a" />
-              <rect x="11" y="17" width="2" height="1" fill="#0f172a" />
-            </svg>
+          <div class="sprite-pair">
+            <button
+              class="animal-btn animal-header"
+              type="button"
+              data-animal="cat"
+              data-hover-line="야옹~ 탭 눌러서 프로젝트도 봐줘!"
+              data-action-line="그르릉… 깔끔한 설계 최고야옹!"
+              aria-label="고양이 캐릭터 (클릭 시 액션)"
+            >
+              <svg class="pixel-sprite header-animal" viewBox="0 0 18 18" width="34" height="34" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+                <!-- 픽셀 고양이 -->
+                <rect x="3" y="1" width="2" height="3" fill="#0f172a" />
+                <rect x="13" y="1" width="2" height="3" fill="#0f172a" />
+                <rect x="4" y="2" width="2" height="2" fill="#f97316" />
+                <rect x="12" y="2" width="2" height="2" fill="#f97316" />
+                <rect x="4" y="3" width="1" height="1" fill="#fda4af" />
+                <rect x="13" y="3" width="1" height="1" fill="#fda4af" />
+                <rect x="5" y="3" width="8" height="1" fill="#0f172a" />
+                <rect x="3" y="4" width="12" height="6" fill="#fb923c" />
+                <rect x="2" y="4" width="1" height="5" fill="#0f172a" />
+                <rect x="15" y="4" width="1" height="5" fill="#0f172a" />
+                <rect x="8" y="4" width="2" height="2" fill="#ea580c" />
+                <rect x="5" y="6" width="2" height="2" fill="#0f172a" />
+                <rect x="11" y="6" width="2" height="2" fill="#0f172a" />
+                <rect x="6" y="8" width="6" height="2" fill="#ffffff" />
+                <rect x="8" y="8" width="2" height="1" fill="#f43f5e" />
+                <rect x="4" y="10" width="9" height="5" fill="#f97316" />
+                <rect x="7" y="11" width="3" height="4" fill="#ffffff" />
+                <rect x="13" y="12" width="3" height="2" fill="#ea580c" />
+                <rect x="15" y="9" width="2" height="3" fill="#f97316" />
+                <rect x="5" y="15" width="2" height="2" fill="#ffffff" />
+                <rect x="10" y="15" width="2" height="2" fill="#ffffff" />
+                <rect x="5" y="17" width="2" height="1" fill="#0f172a" />
+                <rect x="10" y="17" width="2" height="1" fill="#0f172a" />
+              </svg>
+              <span class="animal-bubble" aria-hidden="true">야옹~ 탭 눌러서 프로젝트도 봐줘!</span>
+            </button>
+            <button
+              class="animal-btn animal-header"
+              type="button"
+              data-animal="dog"
+              data-hover-line="멍멍! 끝까지 책임지고 개발해요!"
+              data-action-line="왈왈! 근거 상세 보기 눌러봐!"
+              aria-label="강아지 캐릭터 (클릭 시 액션)"
+            >
+              <svg class="pixel-sprite header-animal sprite-delay-1" viewBox="0 0 18 18" width="34" height="34" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+                <!-- 픽셀 강아지 -->
+                <rect x="4" y="2" width="10" height="1" fill="#0f172a" />
+                <rect x="2" y="4" width="2" height="5" fill="#78350f" />
+                <rect x="14" y="4" width="2" height="5" fill="#78350f" />
+                <rect x="4" y="3" width="10" height="7" fill="#f59e0b" />
+                <rect x="6" y="5" width="1" height="2" fill="#0f172a" />
+                <rect x="11" y="5" width="1" height="2" fill="#0f172a" />
+                <rect x="6" y="7" width="6" height="3" fill="#fef3c7" />
+                <rect x="8" y="7" width="2" height="1" fill="#0f172a" />
+                <rect x="8" y="9" width="2" height="2" fill="#fb7185" />
+                <rect x="5" y="10" width="8" height="5" fill="#f59e0b" />
+                <rect x="7" y="11" width="4" height="4" fill="#fef3c7" />
+                <rect x="13" y="12" width="2" height="2" fill="#d97706" />
+                <rect x="14" y="10" width="2" height="2" fill="#f59e0b" />
+                <rect x="5" y="15" width="2" height="2" fill="#fef3c7" />
+                <rect x="11" y="15" width="2" height="2" fill="#fef3c7" />
+                <rect x="5" y="17" width="2" height="1" fill="#0f172a" />
+                <rect x="11" y="17" width="2" height="1" fill="#0f172a" />
+              </svg>
+              <span class="animal-bubble" aria-hidden="true">멍멍! 끝까지 책임지고 개발해요!</span>
+            </button>
           </div>
         </div>
 
@@ -579,30 +609,40 @@
               관심 분야 &amp; 기술 스택
             </h2>
             <!-- 픽셀 패럿 캐릭터 (36x32) -->
-            <svg class="pixel-sprite header-animal sprite-delay-2" viewBox="0 0 20 18" width="36" height="32" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
-              <!-- 둥근 귀 & 머리 -->
-              <rect x="5" y="2" width="2" height="2" fill="#d97706" />
-              <rect x="9" y="2" width="2" height="2" fill="#d97706" />
-              <rect x="4" y="3" width="7" height="1" fill="#0f172a" />
-              <rect x="3" y="4" width="8" height="5" fill="#fef3c7" />
-              <!-- 패럿 시그니처 갈색 안대 마스크 & 눈 · 분홍 코 -->
-              <rect x="4" y="4" width="6" height="3" fill="#78350f" />
-              <rect x="5" y="5" width="1" height="1" fill="#0f172a" />
-              <rect x="8" y="5" width="1" height="1" fill="#0f172a" />
-              <rect x="2" y="6" width="1" height="1" fill="#fb7185" />
-              <rect x="3" y="7" width="1" height="2" fill="#0f172a" />
-              <!-- 길쭉한 크림 몸통 -->
-              <rect x="6" y="8" width="9" height="5" fill="#fef3c7" />
-              <rect x="7" y="8" width="7" height="1" fill="#fde68a" />
-              <rect x="7" y="12" width="6" height="1" fill="#fde68a" />
-              <rect x="6" y="7" width="8" height="1" fill="#451a03" opacity="0.15" />
-              <!-- 짙은 갈색 앞다리·뒷다리 -->
-              <rect x="6" y="13" width="2" height="3" fill="#451a03" />
-              <rect x="12" y="13" width="2" height="3" fill="#451a03" />
-              <!-- 꼬리 & 짙은 꼬리 끝 -->
-              <rect x="15" y="10" width="2" height="3" fill="#fde68a" />
-              <rect x="17" y="8" width="2" height="3" fill="#451a03" />
-            </svg>
+            <button
+              class="animal-btn animal-header"
+              type="button"
+              data-animal="ferret"
+              data-hover-line="찍찍! 스택 사이를 빠르게 누비는 중!"
+              data-action-line="슝—! Java부터 K8s까지 완료!"
+              aria-label="패럿 캐릭터 (클릭 시 액션)"
+            >
+              <svg class="pixel-sprite header-animal sprite-delay-2" viewBox="0 0 20 18" width="36" height="32" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+                <!-- 둥근 귀 & 머리 -->
+                <rect x="5" y="2" width="2" height="2" fill="#d97706" />
+                <rect x="9" y="2" width="2" height="2" fill="#d97706" />
+                <rect x="4" y="3" width="7" height="1" fill="#0f172a" />
+                <rect x="3" y="4" width="8" height="5" fill="#fef3c7" />
+                <!-- 패럿 시그니처 갈색 안대 마스크 & 눈 · 분홍 코 -->
+                <rect x="4" y="4" width="6" height="3" fill="#78350f" />
+                <rect x="5" y="5" width="1" height="1" fill="#0f172a" />
+                <rect x="8" y="5" width="1" height="1" fill="#0f172a" />
+                <rect x="2" y="6" width="1" height="1" fill="#fb7185" />
+                <rect x="3" y="7" width="1" height="2" fill="#0f172a" />
+                <!-- 길쭉한 크림 몸통 -->
+                <rect x="6" y="8" width="9" height="5" fill="#fef3c7" />
+                <rect x="7" y="8" width="7" height="1" fill="#fde68a" />
+                <rect x="7" y="12" width="6" height="1" fill="#fde68a" />
+                <rect x="6" y="7" width="8" height="1" fill="#451a03" opacity="0.15" />
+                <!-- 짙은 갈색 앞다리·뒷다리 -->
+                <rect x="6" y="13" width="2" height="3" fill="#451a03" />
+                <rect x="12" y="13" width="2" height="3" fill="#451a03" />
+                <!-- 꼬리 & 짙은 꼬리 끝 -->
+                <rect x="15" y="10" width="2" height="3" fill="#fde68a" />
+                <rect x="17" y="8" width="2" height="3" fill="#451a03" />
+              </svg>
+              <span class="animal-bubble" aria-hidden="true">찍찍! 스택 사이를 빠르게 누비는 중!</span>
+            </button>
           </div>
           <dl class="info-list">
             <div class="info-row">
@@ -653,28 +693,38 @@
               공개 · 비공개 정보 범위
             </h2>
             <!-- 픽셀 펭귄 캐릭터 (34x34) -->
-            <svg class="pixel-sprite header-animal sprite-delay-1" viewBox="0 0 18 18" width="34" height="34" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
-              <!-- 머리 & 몸통 -->
-              <rect x="6" y="2" width="6" height="1" fill="#0f172a" />
-              <rect x="4" y="3" width="10" height="12" fill="#1e293b" />
-              <rect x="3" y="8" width="12" height="6" fill="#0f172a" />
-              <!-- 하얀 얼굴 & 배 -->
-              <rect x="6" y="4" width="2" height="3" fill="#ffffff" />
-              <rect x="10" y="4" width="2" height="3" fill="#ffffff" />
-              <rect x="5" y="6" width="8" height="8" fill="#ffffff" />
-              <!-- 눈 & 볼터치 & 주황 부리 -->
-              <rect x="6" y="5" width="1" height="1" fill="#0f172a" />
-              <rect x="11" y="5" width="1" height="1" fill="#0f172a" />
-              <rect x="5" y="7" width="1" height="1" fill="#fda4af" />
-              <rect x="12" y="7" width="1" height="1" fill="#fda4af" />
-              <rect x="8" y="6" width="2" height="2" fill="#f97316" />
-              <!-- 양쪽 날개 -->
-              <rect x="2" y="9" width="2" height="4" fill="#1e293b" />
-              <rect x="14" y="9" width="2" height="4" fill="#1e293b" />
-              <!-- 주황 물갈퀴 발 -->
-              <rect x="5" y="15" width="3" height="2" fill="#f97316" />
-              <rect x="10" y="15" width="3" height="2" fill="#f97316" />
-            </svg>
+            <button
+              class="animal-btn animal-header"
+              type="button"
+              data-animal="penguin"
+              data-hover-line="뒤뚱! 비공개 정보는 내가 지킨다!"
+              data-action-line="꾸엑! 개인정보 0건 이상 무!"
+              aria-label="펭귄 캐릭터 (클릭 시 액션)"
+            >
+              <svg class="pixel-sprite header-animal sprite-delay-1" viewBox="0 0 18 18" width="34" height="34" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+                <!-- 머리 & 몸통 -->
+                <rect x="6" y="2" width="6" height="1" fill="#0f172a" />
+                <rect x="4" y="3" width="10" height="12" fill="#1e293b" />
+                <rect x="3" y="8" width="12" height="6" fill="#0f172a" />
+                <!-- 하얀 얼굴 & 배 -->
+                <rect x="6" y="4" width="2" height="3" fill="#ffffff" />
+                <rect x="10" y="4" width="2" height="3" fill="#ffffff" />
+                <rect x="5" y="6" width="8" height="8" fill="#ffffff" />
+                <!-- 눈 & 볼터치 & 주황 부리 -->
+                <rect x="6" y="5" width="1" height="1" fill="#0f172a" />
+                <rect x="11" y="5" width="1" height="1" fill="#0f172a" />
+                <rect x="5" y="7" width="1" height="1" fill="#fda4af" />
+                <rect x="12" y="7" width="1" height="1" fill="#fda4af" />
+                <rect x="8" y="6" width="2" height="2" fill="#f97316" />
+                <!-- 양쪽 날개 -->
+                <rect x="2" y="9" width="2" height="4" fill="#1e293b" />
+                <rect x="14" y="9" width="2" height="4" fill="#1e293b" />
+                <!-- 주황 물갈퀴 발 -->
+                <rect x="5" y="15" width="3" height="2" fill="#f97316" />
+                <rect x="10" y="15" width="3" height="2" fill="#f97316" />
+              </svg>
+              <span class="animal-bubble" aria-hidden="true">뒤뚱! 비공개 정보는 내가 지킨다!</span>
+            </button>
           </div>
           <div class="scope-columns">
             <div class="scope-group scope-public">
@@ -709,24 +759,34 @@
         </h2>
         <div class="overview-head-right">
           <!-- 파란 목도리 아기 픽셀 펭귄 (32x32) -->
-          <svg class="pixel-sprite header-animal sprite-delay-2" viewBox="0 0 18 18" width="32" height="32" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
-            <rect x="6" y="2" width="6" height="1" fill="#0f172a" />
-            <rect x="4" y="3" width="10" height="12" fill="#1e293b" />
-            <rect x="3" y="8" width="12" height="6" fill="#0f172a" />
-            <rect x="6" y="4" width="2" height="3" fill="#ffffff" />
-            <rect x="10" y="4" width="2" height="3" fill="#ffffff" />
-            <rect x="5" y="6" width="8" height="8" fill="#ffffff" />
-            <rect x="6" y="5" width="1" height="1" fill="#0f172a" />
-            <rect x="11" y="5" width="1" height="1" fill="#0f172a" />
-            <rect x="8" y="6" width="2" height="2" fill="#f97316" />
-            <!-- 코발트 블루 목도리 포인트 -->
-            <rect x="4" y="8" width="10" height="2" fill="#38bdf8" />
-            <rect x="11" y="10" width="2" height="2" fill="#1d4ed8" />
-            <rect x="2" y="9" width="2" height="4" fill="#1e293b" />
-            <rect x="14" y="9" width="2" height="4" fill="#1e293b" />
-            <rect x="5" y="15" width="3" height="2" fill="#f97316" />
-            <rect x="10" y="15" width="3" height="2" fill="#f97316" />
-          </svg>
+          <button
+            class="animal-btn animal-header"
+            type="button"
+            data-animal="baby-penguin"
+            data-hover-line="뽀짝! 위로 올라갈 준비 됐어?"
+            data-action-line="슝! 맨 위로 가보자꾸엑!"
+            aria-label="아기 펭귄 캐릭터 (클릭 시 액션)"
+          >
+            <svg class="pixel-sprite header-animal sprite-delay-2" viewBox="0 0 18 18" width="32" height="32" shape-rendering="crispEdges" aria-hidden="true" focusable="false">
+              <rect x="6" y="2" width="6" height="1" fill="#0f172a" />
+              <rect x="4" y="3" width="10" height="12" fill="#1e293b" />
+              <rect x="3" y="8" width="12" height="6" fill="#0f172a" />
+              <rect x="6" y="4" width="2" height="3" fill="#ffffff" />
+              <rect x="10" y="4" width="2" height="3" fill="#ffffff" />
+              <rect x="5" y="6" width="8" height="8" fill="#ffffff" />
+              <rect x="6" y="5" width="1" height="1" fill="#0f172a" />
+              <rect x="11" y="5" width="1" height="1" fill="#0f172a" />
+              <rect x="8" y="6" width="2" height="2" fill="#f97316" />
+              <!-- 코발트 블루 목도리 포인트 -->
+              <rect x="4" y="8" width="10" height="2" fill="#38bdf8" />
+              <rect x="11" y="10" width="2" height="2" fill="#1d4ed8" />
+              <rect x="2" y="9" width="2" height="4" fill="#1e293b" />
+              <rect x="14" y="9" width="2" height="4" fill="#1e293b" />
+              <rect x="5" y="15" width="3" height="2" fill="#f97316" />
+              <rect x="10" y="15" width="3" height="2" fill="#f97316" />
+            </svg>
+            <span class="animal-bubble" aria-hidden="true">뽀짝! 위로 올라갈 준비 됐어?</span>
+          </button>
           <a class="pixel-btn btn-outline-sm" href="#top">맨 위로 ↑</a>
         </div>
       </div>
@@ -790,6 +850,7 @@
     </footer>
   </div>
 
+  <div id="animal-live" class="sr-only" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
