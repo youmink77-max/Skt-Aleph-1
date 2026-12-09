@@ -104,6 +104,16 @@
     });
 
     button.addEventListener('click', () => {
+      animalButtons.forEach((other) => {
+        if (other !== button) {
+          other.classList.remove('is-talking');
+          const otherBubble = other.querySelector('.animal-bubble');
+          if (otherBubble) {
+            otherBubble.textContent = other.getAttribute('data-hover-line') || '';
+          }
+        }
+      });
+
       if (actTimer) clearTimeout(actTimer);
       if (talkTimer) clearTimeout(talkTimer);
 
